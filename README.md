@@ -242,7 +242,7 @@ The logger is `apps/cadcraft/src/logging.rs`; the web build logs to the browser 
 cadcraft-cli mcp
 # …or bridged to the running app (start it with --control 7979):
 cadcraft-cli mcp --connect 127.0.0.1:7979
-# …or headless, with the agent confined to a work folder:
+# …or headless, with the agent confined to work folders (each flag may repeat):
 cadcraft-cli mcp --automation-read-root ~/work --automation-write-root ~/work/out
 
 # One-shot headless runs:
@@ -411,6 +411,9 @@ buttons, in GNOME's order. **Options ▸ Display ▸ Use system title bar** show
 instead. `CADCRAFT_TITLEBAR=app` or `CADCRAFT_TITLEBAR=system` overrides the detection.
 
 ### FreeBSD
+
+Prebuilt FreeBSD archives require FreeBSD 15.1 or later. They are built against
+FreeBSD 15.1-STABLE; older FreeBSD releases are not supported by these binaries.
 
 | Build | File |
 |---|---|
